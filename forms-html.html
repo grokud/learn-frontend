@@ -11,11 +11,21 @@
       <select name="student" id="student">
         <option value="hoover">Hoover Sukhdeep</option>
         <option>Blendan Smooth</option>
-        <option value="toasty">Toasty McToastface</option>
-      </select>
-      <input type="submit" value="Submit Form" />
-      <label for="full_name">Your name</label>
-      <input type="text" id="full_name" name="name" />
+        <option value="toasty">Toasty McToastface</option></select
+      ><br />
+      <label for="major">Your major</label>
+      <input
+        required
+        type="text"
+        id="major"
+        name="name"
+        minlength="4"
+        maxlength="64"
+      /><br />
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" placeholder="name@example.com" /><br />
+      <input type="reset" value="Reset" />
+      <button type="submit">Submit</button>
     </form>
   </body>
 </html>
