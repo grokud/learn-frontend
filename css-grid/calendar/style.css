@@ -1,0 +1,38 @@
+.calendar {
+  width: 340px;
+  max-width: 100%;
+  padding: 4px;
+  border: 1px solid hsl(210deg 10% 40%);
+  border-radius: 8px;
+  list-style-type: none;
+}
+.day {
+  display: grid;
+  place-content: center;
+  border: 2px solid hsl(210deg 8% 50%);
+  border-radius: 4px;
+  color: white;
+  font-weight: 700;
+  /*
+    “aspect-ratio” ensures that each
+    cell will be square. Because we
+    haven't explicitly defined our
+    rows, the grid algorithm will
+    automatically add rows, and
+    they'll match the height of
+    these children!
+  */
+  aspect-ratio: 1 / 1;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+  background: hsl(210deg 15% 6%);
+}
+body {
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
