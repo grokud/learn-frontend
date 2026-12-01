@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="" />
+    <title>CSS Grid</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .parent {
+        display: grid;
+        grid-template-columns: 1fr 3fr;
+        grid-template-rows: 5rem 1fr;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="parent">
+      <div class="child"></div>
+      <div class="child"></div>
+      <div class="child"></div>
+      <div class="child"></div>
+    </div>
+  </body>
+</html>
