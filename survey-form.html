@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="" />
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="title">freeCodeCamp Survey Form</h1>
+      <p id="description">
+        Thanks for taking the time to help us improve the platform
+      </p>
+    </header>
+    <main>
+      <form id="survey-form">
+        <label for="name-label"> Name </label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your fullname"
+        /><br />
+        <label for="email-label">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter your email required"
+          required
+        /><br />
+        <label for="age-label">Age(optional)</label>
+        <input
+          type="number"
+          id="age"
+          name="age"
+          placeholder="Age"
+          min="18"
+          max="80"
+        />
+        <br /><br />
+        <label for="role">Which option best describe your current role?</label>
+        <br /><br />
+        <select name="role" id="dropdown">
+          <option value="" disabled selected>Select current role</option>
+          <option value="student">Student</option>
+          <option value="full-time-job">Full Time Job</option>
+          <option value="full-time-learner">Full Time Learner</option>
+          <option value="prefer-not-to-say">Prefer not to say</option>
+          <option value="other">Other</option></select
+        ><br />
+        <div role="radiogroup">
+          <p>Would you recommend freeCodeCamp for a friend?</p>
+          <input
+            checked
+            type="radio"
+            id="definitely-option"
+            name="recommend"
+            value="definitely"
+          />
+          <label for="definitely-option">Definitely</label>
+          <input
+            type="radio"
+            id="maybe-option"
+            name="recommend"
+            value="maybe"
+          />
+          <label for="maybe-option">Maybe</label>
+          <input
+            type="radio"
+            id="not-sure-option"
+            name="recommend"
+            value="not-sure"
+          />
+          <label for="not-sure-option">Not sure</label>
+        </div>
+        <br />
+        <label for="feature-label"
+          >What is your favorite feature of freeCodeCamp?
+        </label>
+        <br /><br />
+        <select name="feature-label">
+          <option value="" disabled selected>Select an option</option>
+          <option value="challenges">Challenges</option>
+          <option value="projects">Projects</option>
+          <option value="community">Community</option>
+          <option value="open-source">Open source</option></select
+        ><br />
+      </form>
+    </main>
+  </body>
+</html>
