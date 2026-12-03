@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Page Title</title>
+  </head>
+  <body>
+    <body>
+      <div id="root"></div>
+      <script src="https://unpkg.com/react@16.12.0/umd/react.development.js"></script>
+      <script src="https://unpkg.com/react-dom@16.12.0/umd/react-dom.development.js"></script>
+      <script src="https://unpkg.com/@babel/standalone@7.8.3/babel.js"></script>
+      <script type="text/babel">
+        function UsernameForm() {
+          function handleClick(event) {
+            event.preventDefault();
+            console.dir(event.target);
+            const username = event.target.elements.usernameInput.value;
+            alert(`You entered: ${username}`);
+          }
+          return (
+            <form onSubmit={handleClick}>
+              <div>
+                <label htmlFor="usernameInput">Username: </label>
+                <input type="text" id="usernameInput" />
+              </div>
+              <button type="submit">Submit</button>
+            </form>
+          );
+        }
+
+        ReactDOM.render(<UsernameForm />, document.getElementById("root"));
+      </script>
+    </body>
+  </body>
+</html>
